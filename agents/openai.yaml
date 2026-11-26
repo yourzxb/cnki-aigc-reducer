@@ -1,0 +1,4 @@
+interface:
+  display_name: "CNKI AIGC Reducer"
+  short_description: "Map CNKI marks, preserve evidence, and track retests"
+  default_prompt: "Use $cnki-aigc-reducer to inspect significant and suspected passages, revise the authorized text, preserve facts and requested length, and distinguish document QA from a verified CNKI retest."
